@@ -2,6 +2,8 @@
 
 [简体中文](README.zh.md)
 
+Not Formal, is test
+
 An Android project that uses **no Gradle at all**: `aapt2 + javac + d8 + zipalign (+apksigner)` are chained together by hand to pack a cross-compiled CPython (**three ABIs**) into an APK and embed it via JNI so it runs inside a full-screen terminal.
 Type `python xxx.py` in the terminal and `import tkinter` in your script, and a window really does open on the screen.
 
