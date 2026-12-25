@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+现在只是测试，不是正式版
+
 一个**完全不用 Gradle**的 Android 工程：`aapt2 + javac + d8 + zipalign(+apksigner)` 手工串起来，
 把交叉编译好的 CPython（**三套 ABI**）打进 APK，用 JNI 嵌进一个全屏终端里跑。
 终端里敲 `python xxx.py`，脚本里 `import tkinter`，窗口就真的铺在屏幕上。
